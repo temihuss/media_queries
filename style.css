@@ -1,0 +1,39 @@
+*{
+    box-sizing: border-box;
+}
+h1{
+    text-align: center;
+    margin: 2.5rem;
+}
+
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    text-align: center;
+}
+
+.boxes{
+    background: grey;
+    padding: 25px;
+    flex: 21.25%;
+}
+
+@media screen and (max-width: 992px){
+    .boxes{
+        flex: 47.5%;
+        background-color: rgba(24, 118, 200, 0.619);
+    }
+    h1{
+        font-size: 1.5rem;
+        font-family: 'Courier New', Courier, monospace;
+    }
+}
+
+@media screen and (max-width: 600px) {
+
+    .container{
+        flex-direction: column;
+    }
+    
+}
